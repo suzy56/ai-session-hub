@@ -19,9 +19,6 @@ jobs:
           - os: macos-latest
             arch: arm64
             target: macos-arm64
-          - os: macos-13
-            arch: x86_64
-            target: macos-x64
           - os: ubuntu-latest
             arch: x86_64
             target: linux-x64
@@ -68,6 +65,5 @@ jobs:
         with:
           files: |
             ai-session-hub-macos-arm64/ai-session-hub-macos-arm64.tar.gz
-            ai-session-hub-macos-x64/ai-session-hub-macos-x64.tar.gz
             ai-session-hub-linux-x64/ai-session-hub-linux-x64.tar.gz
           generate_release_notes: true

@@ -15,6 +15,7 @@ VALID_TOOLS = {
     "hermes",
     "omp",
     "dsh",
+    "agy",
     "cursor-ide",
 }
 
@@ -107,7 +108,12 @@ def discover_default_sources() -> list[SourceSpec]:
     if dsh_root.exists():
         sources.append(SourceSpec(tool="dsh", root=dsh_root))
 
-    # 6. Cursor IDE
+    # 6. Antigravity CLI (agy)
+    agy_root = home / ".gemini" / "antigravity-cli"
+    if agy_root.exists():
+        sources.append(SourceSpec(tool="agy", root=agy_root))
+
+    # 7. Cursor IDE
     cursor_root = app_support / "Cursor"
     if cursor_root.exists():
         sources.append(SourceSpec(tool="cursor-ide", root=cursor_root))

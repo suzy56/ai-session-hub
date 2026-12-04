@@ -32,7 +32,7 @@ def register_adapter(tool: str, adapter: Adapter) -> None:
 def _ensure_registered() -> None:
     # Importing one concrete adapter must not suppress registration of the rest.
     # Python caches these imports, so repeated lookups do not recreate adapters.
-    from ai_session_hub.adapters import catalog, claude, codex, dsh, hermes, omp
+    from ai_session_hub.adapters import agy, catalog, claude, codex, dsh, hermes, omp
 
 
 def get_adapter(tool: str) -> Adapter | None:

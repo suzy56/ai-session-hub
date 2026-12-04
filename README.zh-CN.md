@@ -56,6 +56,7 @@ AI Session Hub 深度适配各大主流 AI 编程工具的原生转录格式与�
 | **Hermes Agent** | `~/.hermes/state.db` | ✅ | ✅ | ✅ | 智能追踪上下文压缩末梢与 Profile 环境 |
 | **Oh My Pi (OMP)** | `~/.omp/agent/sessions/` | ✅ | ✅ | ✅ | 支持原生 JSONL 会话与多 Profile 隔离 |
 | **DeepSeek Harness (DSH)** | `~/.dsh/sessions/` | ✅ | ✅ | ✅ | 流式解压 `.jsonl.zstd`，支持长会话恢复 |
+| **Antigravity CLI (agy)** | `~/.gemini/antigravity-cli/` | ✅ | ✅ | ✅ | 解析完整 JSONL 转录、摘要数据库与子代理会话 |
 | **Cursor IDE** | `~/Library/Application Support/Cursor/` | 仅元数据 | — | — | 自动发现本地工作区与会话元数据 |
 
 ---

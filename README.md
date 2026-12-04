@@ -56,6 +56,7 @@ AI Session Hub supports native transcript parsing, token accounting, and verifie
 | **Hermes Agent** | `~/.hermes/state.db` | ✅ | ✅ | ✅ | Compression tip continuation & profile tracking |
 | **Oh My Pi (OMP)** | `~/.omp/agent/sessions/` | ✅ | ✅ | ✅ | Full transcript JSONL & profile isolation |
 | **DeepSeek Harness (DSH)** | `~/.dsh/sessions/` | ✅ | ✅ | ✅ | Compressed streaming `.jsonl.zstd` reader |
+| **Antigravity CLI (agy)** | `~/.gemini/antigravity-cli/` | ✅ | ✅ | ✅ | Full transcript JSONL, summary DB & subagent detection |
 | **Cursor IDE** | `~/Library/Application Support/Cursor/` | Metadata | — | — | Metadata discovery & project linking |
 
 ---

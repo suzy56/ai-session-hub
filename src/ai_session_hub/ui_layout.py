@@ -22,6 +22,7 @@ PLATFORM_LABELS = {
     "hermes": "Hermes",
     "omp": "OMP",
     "dsh": "DSH",
+    "agy": "Antigravity",
     "cursor-ide": "Cursor IDE",
 }
 
